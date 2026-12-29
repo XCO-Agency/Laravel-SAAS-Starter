@@ -3,7 +3,6 @@
     "allow": [    ]
   },
   "enabledMcpjsonServers": [
-    "laravel-boost",
-    "herd"
+    "laravel-boost"
   ]
 }
